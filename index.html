@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="src/output.css" rel="stylesheet" />
+  </head>
+  <body class="bg-amber-50">
+    <div class="container py-5 m-auto grid grid-cols-3 gap-6">
+      <div class="card bg-base-100 w-96 shadow-sm py-4">
+        <figure>
+          <img src="images/triangle.png" alt="triangle" />
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Triangle</h2>
+          <p>Area (A) = 0.5 X b X h</p>
+          <div class="input-field">
+            <input
+              type="number"
+              placeholder="base"
+              id="base"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+            <input
+              type="number"
+              placeholder="height"
+              id="height"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+          </div>
+          <div class="trianglevalu">
+            <p class="font-bold">
+              Triangle Value:
+              <span class="via-red-400" id="trianglevalu"></span>cm<sup>2</sup>
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="triangelArea()">
+              Calculate
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-base-100 w-96 shadow-sm py-4">
+        <figure>
+          <img src="images/rectangle.png" alt="rectangle" />
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Rectangle</h2>
+          <p>
+            Area (A) = W X I
+          </p>
+          <div class="input-field">
+            <input
+              type="number"
+              placeholder="length"
+              id="length"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+            <input
+              type="number"
+              placeholder="width"
+              id="width"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+          </div>
+          <div class="rectanglevalue">
+            <p class="font-bold">
+              Rectangle Value: 
+              <span class="via-red-400" id="rectanglevalue"></span>cm<sup>2</sup>
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="rectangleArea()">
+              Calculate
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-base-100 w-96 shadow-sm py-4">
+        <figure>
+          <img src="images/parallelogram.png" alt="parallelogram" />
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Parallelogram</h2>
+          <p>
+            Area (A) = B X H
+          </p>
+          <div class="input-field">
+            <input
+              type="number"
+              placeholder="length"
+              id="parallelogram-base"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+            <input
+              type="number"
+              placeholder="width"
+              id="parallelogram-width"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+          </div>
+          <div class="parallelogramvalue">
+            <p class="font-bold">
+              Rectangle Value: 
+              <span class="via-red-400" id="parallelogramvalue"></span>cm<sup>2</sup>
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="parallelogramArea()">
+              Calculate
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="card bg-base-100 w-96 shadow-sm py-4">
+        <figure>
+          <img src="images/rhombus.png" alt="rhombus" />
+        </figure>
+        <div class="card-body">
+          <h2 class="card-title">Rhombus</h2>
+          <p>
+            Area (A) = B X H
+          </p>
+          <div class="input-field">
+            <input
+              type="number"
+              placeholder="length"
+              id="rhombus-base"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+            <input
+              type="number"
+              placeholder="width"
+              id="rhombus-width"
+              class="bg-amber-50 placeholder:text-black text-black"
+            />
+          </div>
+          <div class="rhombusvalue">
+            <p class="font-bold">
+              Rectangle Value: 
+              <span class="via-red-400" id="rhombusvalue"></span>cm<sup>2</sup>
+            </p>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" onclick="rhombusArea()">
+              Calculate
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
